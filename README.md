@@ -142,7 +142,7 @@ Las simulaciones de Monte Carlo y el *bootstrap* fijan una semilla (`set.seed()`
 
 ## Cómo citar
 
-> Cervera, A. (2026). *[Título exacto del TFG]* [Trabajo de Fin de Grado, Universitat de València]. *[URL de RODERIC, si se deposita]*
+> Cervera, A. (2026). *Carteras de inversión para la jubilación: 60/40 clásica frente a una alternativa diversificada (50/20/30)* [Trabajo de Fin de Grado, Universitat de València].
 
 ## Licencia
 
@@ -152,4 +152,4 @@ Las simulaciones de Monte Carlo y el *bootstrap* fijan una semilla (`set.seed()`
 
 ---
 
-*Contacto:* *[email]* · *[LinkedIn]*
+*Contacto:* *acerveraal@gmail.com* · *https://www.linkedin.com/in/alejandro-cervera-alcala/*
