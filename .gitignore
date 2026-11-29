@@ -1,0 +1,33 @@
+# --- Datos: sujetos a licencia (LSEG / Refinitiv), no se redistribuyen --------
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+# Rendimientos diarios derivados de las series con licencia
+output/tables/rendimientos_carteras.csv
+
+# --- R / RStudio --------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp*
+.Ruserdata
+Rplots.pdf
+*_cache/
+
+# --- Credenciales y configuración local ---------------------------------------
+.env
+.env.*
+.Renviron
+
+# --- Documentos de trabajo (se publica solo el PDF) ---------------------------
+*.docx
+~$*
+
+# --- Sistema y editores -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
